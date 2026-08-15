@@ -641,6 +641,7 @@ public class Application {
      * Использует многопоточность через Thread.
      */
     private void handleCountOccurrences() {
+
         System.out.println("\n🔍 ПОДСЧЕТ ВХОЖДЕНИЙ");
         System.out.println("-".repeat(40));
 

@@ -84,4 +84,4 @@ John Doe;password123;john.doe@example.com
 
 # 👥 Автор
 
-[Коренев Владимир](github.com/C0sm0Black)
+Коренев Владимир ([github.com/C0sm0Black](https://github.com/C0sm0Black/))
