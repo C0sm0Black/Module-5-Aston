@@ -338,7 +338,7 @@ public class Application {
 
         sortStrategy = createSortStrategy(algorithm);
         System.out.println("✅ Выбрана стратегия: " + algorithm.getDisplayName());
-        System.out.println("✅ Сортировка будет по: имя -> пароль -> email");
+        System.out.println("✅ Сортировка будет по: имя -> email -> пароль ");
 
     }
 
@@ -473,7 +473,7 @@ public class Application {
 
         UserComparator comparator = new UserComparator();
 
-        System.out.println("⏳ Сортировка по: имя -> пароль -> email...");
+        System.out.println("⏳ Сортировка по: имя -> email -> пароль ...");
         sortStrategy.sort(users, comparator);
 
         System.out.println("✅ Сортировка выполнена успешно!");
@@ -507,22 +507,24 @@ public class Application {
      * Выводит пользователей в табличном формате.
      */
     private void displayUsers() {
+
         if (users.isEmpty()) {
             System.out.println("Список пуст");
             return;
         }
 
-        System.out.println("\n" + "=".repeat(100));
-        System.out.printf("%-5s %-20s %-25s %-15s %-15s %-15s%n",
+        System.out.println("\n" + "=".repeat(115));
+
+        System.out.printf("%-5s %-25s %-45s %-10s %-15s %-15s%n",
                 "#", "Имя", "Email", "Пароль", "Длина имени", "Четность");
-        System.out.println("-".repeat(100));
+        System.out.println("-".repeat(115));
 
         int index = 1;
         for (User user : users) {
             int nameLength = user.getName().length();
             String parity = nameLength % 2 == 0 ? "Четное" : "Нечетное";
 
-            System.out.printf("%-5d %-20s %-25s %-15s %-15d %-15s%n",
+            System.out.printf("%-5d %-25s %-45s %-10s %-15d %-15s%n",
                     index++,
                     user.getName(),
                     user.getEmail(),
@@ -530,7 +532,7 @@ public class Application {
                     nameLength,
                     parity);
         }
-        System.out.println("=".repeat(100));
+        System.out.println("=".repeat(115));
     }
 
     /**
@@ -849,7 +851,7 @@ public class Application {
         SortStrategy sortStrategy = new BubbleSortStrategy();
         sortStrategy.sort(demoUsers, new UserComparator());
 
-        System.out.println("\n   После сортировки (имя -> пароль -> email):");
+        System.out.println("\n   После сортировки ( -> email -> пароль):");
 
         for (User user : demoUsers) {
             System.out.println("   - " + user.getName() + " | " + user.getPassword() + " | " + user.getEmail());
