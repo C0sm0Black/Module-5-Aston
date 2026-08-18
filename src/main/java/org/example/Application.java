@@ -456,6 +456,7 @@ public class Application {
      * Выполняет сортировку пользователей.
      */
     private void handleExecuteSort() {
+
         System.out.println("\n🔄 ВЫПОЛНЕНИЕ СОРТИРОВКИ");
         System.out.println("-".repeat(40));
 

@@ -11,10 +11,7 @@ import java.util.stream.IntStream;
  * Обработчик ручного ввода данных.
  * Пользователь вводит данные с клавиатуры.
  * Заполняет кастомную коллекцию напрямую через стримы.
- *
- * @author Your Name
- * @version 1.0
- */
+*/
 public class ManualInputHandler implements DataInputHandler {
 
     private final UserValidator validator;

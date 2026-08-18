@@ -14,10 +14,7 @@ import java.util.stream.IntStream;
  * Обработчик случайной генерации данных.
  * Генерирует случайных пользователей.
  * Заполняет кастомную коллекцию напрямую через стримы.
- *
- * @author Your Name
- * @version 1.0
- */
+*/
 public class RandomInputHandler implements DataInputHandler {
 
     private final Random random = new Random();

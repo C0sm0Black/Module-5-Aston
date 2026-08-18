@@ -2,9 +2,6 @@ package org.example.enums;
 
 /**
  * Enum с числовыми полями для сортировки четных/нечетных значений.
- *
- * @author Your Name
- * @version 1.0
  */
 public enum NumericField {
 

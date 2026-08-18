@@ -14,9 +14,6 @@ import java.util.stream.Stream;
  * Обработчик ввода данных из файла.
  * Читает пользователей из текстового файла.
  * Заполняет кастомную коллекцию напрямую через стримы.
- *
- * @author Your Name
- * @version 1.0
  */
 public class FileInputHandler implements DataInputHandler {
 

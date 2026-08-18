@@ -10,6 +10,9 @@ import java.util.stream.Collector;
 import java.util.stream.Stream;
 import java.util.stream.StreamSupport;
 
+/**
+ * Кастомная коллекция
+ */
 public class CustomLinkedList<T> implements Iterable<T> {
 
     private Node<T> head;
